@@ -51,7 +51,7 @@ Los datos fueron **proporcionados por la organización del concurso PyWeekend 20
 ```
 .
 ├── ANALISIS_DE_SEGURIDAD_VIAL.ipynb
-├── docs/DOCUMENTACION.md
+├── docs/
 ├── images/
 ├── LICENSE
 └── README.md
