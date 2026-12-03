@@ -1,9 +1,10 @@
 # 🚦 Análisis de la Seguridad Vial en Ecuador (2021–2024)
-
 Análisis exploratorio de más de **85 mil siniestros de tránsito** para entender **dónde, cuándo y por qué** ocurren los más graves. Desarrollado para el concurso **PyWeekend 2025 (Data Masters)**.
 
 <!-- Pega aquí 1 o 2 capturas: el mapa por cantón y el mapa de calor día/hora -->
 ![Mapa de víctimas por cantón](images/mapa_cantones.png)
+Este el primer proyecto de análisis de datos que realicé 🥹
+
 
 ## 🎯 Preguntas que responde
 
