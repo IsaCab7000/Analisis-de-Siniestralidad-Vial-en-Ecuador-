@@ -27,9 +27,12 @@ Análisis exploratorio de más de **85 mil siniestros de tránsito** para entend
 3. **Corrección de datos:** coordenadas faltantes de cantones completadas con geocodificación (`geopy`).
 4. **Visualización:** mapa coroplético por cantón, mapa de calor día/hora, gráficos de causas por año y distribución por zona (`Plotly`).
 
-## 🧰 Tecnologías
-
-Python · pandas · Plotly Express · GeoJSON · geopy
+## 🧰 Lenguajes y librerías
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly%20Express-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![GeoJSON](https://img.shields.io/badge/GeoJSON-2E8B57?style=for-the-badge)
+![geopy](https://img.shields.io/badge/geopy-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ## ▶️ Cómo ejecutarlo
 
